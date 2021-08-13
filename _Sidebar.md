@@ -1,3 +1,0 @@
-JAva
-adkld
-sad
